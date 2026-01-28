@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400;1,500&display=swap');
+
+:root {
+    --color:dodgerblue;
+}
+
+* {
+ background-color: #010718;
+}
+
+p {
+  
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    margin: 300px;
+    margin-left: 400px;
+    border: 2px solid var(--color);
+    background: rgb(0 0 200 / 0.6);
+    color: rgb(255 255 255 / 1);
+    box-shadow: 1px 1px 2px var(--color);
+    border-radius: 10px;
+    padding: 3px 10px;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
